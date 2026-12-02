@@ -6,47 +6,47 @@
   "holdings": [
     {
       "ticker": "JAAA",
-      "weight": 15.77
-    },
-    {
-      "ticker": "000660.KS",
-      "weight": 15.77
-    },
-    {
-      "ticker": "TSLA",
-      "weight": 13.53
-    },
-    {
-      "ticker": "GOOGL",
-      "weight": 13.03
-    },
-    {
-      "ticker": "458730.KS",
-      "weight": 12.27
+      "weight": 17.64
     },
     {
       "ticker": "CASH",
-      "weight": 11.25
+      "weight": 15.56
+    },
+    {
+      "ticker": "000660.KS",
+      "weight": 12.98
+    },
+    {
+      "ticker": "TSLA",
+      "weight": 12.74
+    },
+    {
+      "ticker": "GOOGL",
+      "weight": 12.27
+    },
+    {
+      "ticker": "458730.KS",
+      "weight": 11.54
     },
     {
       "ticker": "003230.KS",
-      "weight": 6.39
+      "weight": 6.01
     },
     {
       "ticker": "012330.KS",
-      "weight": 4.76
+      "weight": 4.48
     },
     {
       "ticker": "133690.KS",
-      "weight": 3.44
+      "weight": 3.24
     },
     {
       "ticker": "360750.KS",
-      "weight": 3.21
+      "weight": 3.02
     },
     {
       "ticker": "SPCX",
-      "weight": 0.58
+      "weight": 0.52
     }
   ],
   "scopes": [
@@ -55,27 +55,27 @@
       "holdings": [
         {
           "ticker": "JAAA",
-          "weight": 23.06
-        },
-        {
-          "ticker": "000660.KS",
-          "weight": 23.06
-        },
-        {
-          "ticker": "TSLA",
-          "weight": 19.78
-        },
-        {
-          "ticker": "GOOGL",
-          "weight": 19.04
+          "weight": 25.09
         },
         {
           "ticker": "CASH",
-          "weight": 14.22
+          "weight": 20.1
+        },
+        {
+          "ticker": "000660.KS",
+          "weight": 18.47
+        },
+        {
+          "ticker": "TSLA",
+          "weight": 18.13
+        },
+        {
+          "ticker": "GOOGL",
+          "weight": 17.47
         },
         {
           "ticker": "SPCX",
-          "weight": 0.84
+          "weight": 0.74
         }
       ]
     },

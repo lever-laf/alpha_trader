@@ -329,6 +329,12 @@
       "n": "Janus Henderson AAA CLO ETF",
       "th": "지수·자산배분",
       "lev": 1
+    },
+    "QLD": {
+      "n": "QLD",
+      "th": "지수·자산배분",
+      "lev": 2,
+      "sub": "나스닥100 2x"
     }
   },
   "alias": {
