@@ -1,0 +1,138 @@
+{
+  "member": "리",
+  "date": "2026-11-10",
+  "index": 100,
+  "note": "직투 QLD(나스닥100 2배) 신규 매수. 나머지 계좌는 변동 없음.",
+  "holdings": [
+    {
+      "ticker": "CASH",
+      "weight": 27.7
+    },
+    {
+      "ticker": "TSLA",
+      "weight": 13.5
+    },
+    {
+      "ticker": "GOOGL",
+      "weight": 13.28
+    },
+    {
+      "ticker": "458730.KS",
+      "weight": 12.2
+    },
+    {
+      "ticker": "000660.KS",
+      "weight": 9.44
+    },
+    {
+      "ticker": "003230.KS",
+      "weight": 6.26
+    },
+    {
+      "ticker": "012330.KS",
+      "weight": 4.71
+    },
+    {
+      "ticker": "JAAA",
+      "weight": 3.58
+    },
+    {
+      "ticker": "133690.KS",
+      "weight": 3.06
+    },
+    {
+      "ticker": "360750.KS",
+      "weight": 2.98
+    },
+    {
+      "ticker": "QLD",
+      "weight": 2.78
+    },
+    {
+      "ticker": "SPCX",
+      "weight": 0.51
+    }
+  ],
+  "scopes": [
+    {
+      "name": "직투",
+      "holdings": [
+        {
+          "ticker": "CASH",
+          "weight": 37.87
+        },
+        {
+          "ticker": "TSLA",
+          "weight": 19.47
+        },
+        {
+          "ticker": "GOOGL",
+          "weight": 19.15
+        },
+        {
+          "ticker": "000660.KS",
+          "weight": 13.61
+        },
+        {
+          "ticker": "JAAA",
+          "weight": 5.16
+        },
+        {
+          "ticker": "QLD",
+          "weight": 4.01
+        },
+        {
+          "ticker": "SPCX",
+          "weight": 0.73
+        }
+      ]
+    },
+    {
+      "name": "ISA",
+      "holdings": [
+        {
+          "ticker": "003230.KS",
+          "weight": 51.71
+        },
+        {
+          "ticker": "012330.KS",
+          "weight": 38.95
+        },
+        {
+          "ticker": "CASH",
+          "weight": 9.34
+        }
+      ]
+    },
+    {
+      "name": "IRP",
+      "holdings": [
+        {
+          "ticker": "458730.KS",
+          "weight": 97.89
+        },
+        {
+          "ticker": "CASH",
+          "weight": 2.11
+        }
+      ]
+    },
+    {
+      "name": "연금저축",
+      "holdings": [
+        {
+          "ticker": "133690.KS",
+          "weight": 50.17
+        },
+        {
+          "ticker": "360750.KS",
+          "weight": 48.98
+        },
+        {
+          "ticker": "CASH",
+          "weight": 0.85
+        }
+      ]
+    }
+  ]
+}

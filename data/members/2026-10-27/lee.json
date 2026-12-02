@@ -1,0 +1,130 @@
+{
+  "member": "리",
+  "date": "2026-10-27",
+  "index": 100,
+  "note": "직투 SK하이닉스 일부 매도, 대금은 현금 보유. 나머지 계좌는 변동 없음.",
+  "holdings": [
+    {
+      "ticker": "CASH",
+      "weight": 18.93
+    },
+    {
+      "ticker": "JAAA",
+      "weight": 17.27
+    },
+    {
+      "ticker": "TSLA",
+      "weight": 14.02
+    },
+    {
+      "ticker": "458730.KS",
+      "weight": 11.7
+    },
+    {
+      "ticker": "GOOGL",
+      "weight": 11.03
+    },
+    {
+      "ticker": "000660.KS",
+      "weight": 10.25
+    },
+    {
+      "ticker": "003230.KS",
+      "weight": 5.86
+    },
+    {
+      "ticker": "012330.KS",
+      "weight": 4.38
+    },
+    {
+      "ticker": "133690.KS",
+      "weight": 3.11
+    },
+    {
+      "ticker": "360750.KS",
+      "weight": 2.94
+    },
+    {
+      "ticker": "SPCX",
+      "weight": 0.51
+    }
+  ],
+  "scopes": [
+    {
+      "name": "직투",
+      "holdings": [
+        {
+          "ticker": "CASH",
+          "weight": 24.84
+        },
+        {
+          "ticker": "JAAA",
+          "weight": 24.46
+        },
+        {
+          "ticker": "TSLA",
+          "weight": 19.85
+        },
+        {
+          "ticker": "GOOGL",
+          "weight": 15.62
+        },
+        {
+          "ticker": "000660.KS",
+          "weight": 14.51
+        },
+        {
+          "ticker": "SPCX",
+          "weight": 0.72
+        }
+      ]
+    },
+    {
+      "name": "ISA",
+      "holdings": [
+        {
+          "ticker": "003230.KS",
+          "weight": 51.67
+        },
+        {
+          "ticker": "012330.KS",
+          "weight": 38.56
+        },
+        {
+          "ticker": "CASH",
+          "weight": 9.77
+        }
+      ]
+    },
+    {
+      "name": "IRP",
+      "holdings": [
+        {
+          "ticker": "458730.KS",
+          "weight": 97.84
+        },
+        {
+          "ticker": "CASH",
+          "weight": 2.16
+        }
+      ]
+    },
+    {
+      "name": "연금저축",
+      "holdings": [
+        {
+          "ticker": "133690.KS",
+          "weight": 50.96
+        },
+        {
+          "ticker": "360750.KS",
+          "weight": 48.21
+        },
+        {
+          "ticker": "CASH",
+          "weight": 0.83
+        }
+      ]
+    }
+  ]
+}

@@ -212,6 +212,60 @@
           "file": "kirisi.json"
         }
       ]
+    },
+    {
+      "date": "2026-10-27",
+      "members": [
+        {
+          "id": "리",
+          "file": "lee.json"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-29",
+      "members": [
+        {
+          "id": "리",
+          "file": "lee.json"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "members": [
+        {
+          "id": "리",
+          "file": "lee.json"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-10",
+      "members": [
+        {
+          "id": "리",
+          "file": "lee.json"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-16",
+      "members": [
+        {
+          "id": "리",
+          "file": "lee.json"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "members": [
+        {
+          "id": "리",
+          "file": "lee.json"
+        }
+      ]
     }
   ]
 }
