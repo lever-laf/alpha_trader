@@ -1,0 +1,64 @@
+{
+  "member": "lever",
+  "date": "2026-11-16",
+  "index": 100.0,
+  "note": "아이렌(IREN) 전량 매도, 매도 대금은 현금 보유. 이번 제출부터 계좌 전체 기준(국내 주식·현금 포함)으로 기록.",
+  "holdings": [
+    {
+      "ticker": "NVDA",
+      "weight": 30.1
+    },
+    {
+      "ticker": "MU",
+      "weight": 11.85
+    },
+    {
+      "ticker": "TSLA",
+      "weight": 9.39
+    },
+    {
+      "ticker": "GOOGL",
+      "weight": 9.35
+    },
+    {
+      "ticker": "SNDK",
+      "weight": 8.0
+    },
+    {
+      "ticker": "TSLL",
+      "weight": 5.99
+    },
+    {
+      "ticker": "PLTR",
+      "weight": 5.29
+    },
+    {
+      "ticker": "SSO",
+      "weight": 4.04
+    },
+    {
+      "ticker": "ILMN",
+      "weight": 3.59
+    },
+    {
+      "ticker": "SOXL",
+      "weight": 3.46
+    },
+    {
+      "ticker": "SPCX",
+      "weight": 2.72
+    },
+    {
+      "ticker": "CASH",
+      "weight": 2.46
+    },
+    {
+      "ticker": "CRCL",
+      "weight": 2.19
+    },
+    {
+      "ticker": "TQQQ",
+      "weight": 1.57
+    }
+  ]
+}

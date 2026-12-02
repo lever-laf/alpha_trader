@@ -1,0 +1,60 @@
+{
+  "member": "lever",
+  "date": "2026-11-24",
+  "index": 100.0,
+  "note": "엔비디아·마이크론 축소, 샌디스크 전량 매도. SpaceX·SSO·TQQQ 비중 확대, 나머지는 현금.",
+  "holdings": [
+    {
+      "ticker": "CASH",
+      "weight": 18.62
+    },
+    {
+      "ticker": "TSLA",
+      "weight": 10.33
+    },
+    {
+      "ticker": "NVDA",
+      "weight": 10.3
+    },
+    {
+      "ticker": "GOOGL",
+      "weight": 10.0
+    },
+    {
+      "ticker": "SPCX",
+      "weight": 9.46
+    },
+    {
+      "ticker": "SSO",
+      "weight": 8.03
+    },
+    {
+      "ticker": "TQQQ",
+      "weight": 6.78
+    },
+    {
+      "ticker": "TSLL",
+      "weight": 6.56
+    },
+    {
+      "ticker": "PLTR",
+      "weight": 5.77
+    },
+    {
+      "ticker": "MU",
+      "weight": 5.64
+    },
+    {
+      "ticker": "ILMN",
+      "weight": 4.03
+    },
+    {
+      "ticker": "SOXL",
+      "weight": 2.51
+    },
+    {
+      "ticker": "CRCL",
+      "weight": 1.97
+    }
+  ]
+}

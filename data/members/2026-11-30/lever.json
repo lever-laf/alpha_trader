@@ -1,0 +1,84 @@
+{
+  "member": "lever",
+  "date": "2026-11-30",
+  "index": 100.0,
+  "note": "삼성바이오로직스·앱셀레라 신규 편입, 알파벳·SOXL 추가. SSO 일부를 QLD로 교체.",
+  "holdings": [
+    {
+      "ticker": "CASH",
+      "weight": 42.13
+    },
+    {
+      "ticker": "005930.KS",
+      "weight": 17.84
+    },
+    {
+      "ticker": "GOOGL",
+      "weight": 4.52
+    },
+    {
+      "ticker": "TSLA",
+      "weight": 4.52
+    },
+    {
+      "ticker": "SPCX",
+      "weight": 4.22
+    },
+    {
+      "ticker": "NVDA",
+      "weight": 4.12
+    },
+    {
+      "ticker": "TQQQ",
+      "weight": 3.08
+    },
+    {
+      "ticker": "TSLL",
+      "weight": 3.06
+    },
+    {
+      "ticker": "SSO",
+      "weight": 2.79
+    },
+    {
+      "ticker": "MU",
+      "weight": 2.52
+    },
+    {
+      "ticker": "PLTR",
+      "weight": 2.46
+    },
+    {
+      "ticker": "SOXL",
+      "weight": 2.02
+    },
+    {
+      "ticker": "ILMN",
+      "weight": 1.71
+    },
+    {
+      "ticker": "207940.KS",
+      "weight": 1.47
+    },
+    {
+      "ticker": "000660.KS",
+      "weight": 1.35
+    },
+    {
+      "ticker": "CRCL",
+      "weight": 0.81
+    },
+    {
+      "ticker": "ABCL",
+      "weight": 0.57
+    },
+    {
+      "ticker": "QLD",
+      "weight": 0.53
+    },
+    {
+      "ticker": "0193T0.KS",
+      "weight": 0.28
+    }
+  ]
+}

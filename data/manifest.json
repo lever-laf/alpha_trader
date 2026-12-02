@@ -255,6 +255,37 @@
         {
           "id": "리",
           "file": "lee.json"
+        },
+        {
+          "id": "lever",
+          "file": "lever.json"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "members": [
+        {
+          "id": "lever",
+          "file": "lever.json"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "members": [
+        {
+          "id": "lever",
+          "file": "lever.json"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "members": [
+        {
+          "id": "lever",
+          "file": "lever.json"
         }
       ]
     },
@@ -264,6 +295,10 @@
         {
           "id": "리",
           "file": "lee.json"
+        },
+        {
+          "id": "lever",
+          "file": "lever.json"
         }
       ]
     }

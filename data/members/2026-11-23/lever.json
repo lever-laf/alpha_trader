@@ -1,0 +1,64 @@
+{
+  "member": "lever",
+  "date": "2026-11-23",
+  "index": 100.0,
+  "note": "엔비디아 일부 매도, 현금 비중 확대.",
+  "holdings": [
+    {
+      "ticker": "NVDA",
+      "weight": 27.15
+    },
+    {
+      "ticker": "MU",
+      "weight": 12.0
+    },
+    {
+      "ticker": "TSLA",
+      "weight": 9.81
+    },
+    {
+      "ticker": "GOOGL",
+      "weight": 9.57
+    },
+    {
+      "ticker": "SNDK",
+      "weight": 7.14
+    },
+    {
+      "ticker": "TSLL",
+      "weight": 6.24
+    },
+    {
+      "ticker": "CASH",
+      "weight": 5.55
+    },
+    {
+      "ticker": "PLTR",
+      "weight": 5.41
+    },
+    {
+      "ticker": "SSO",
+      "weight": 3.94
+    },
+    {
+      "ticker": "ILMN",
+      "weight": 3.83
+    },
+    {
+      "ticker": "SOXL",
+      "weight": 3.15
+    },
+    {
+      "ticker": "SPCX",
+      "weight": 2.71
+    },
+    {
+      "ticker": "CRCL",
+      "weight": 2.0
+    },
+    {
+      "ticker": "TQQQ",
+      "weight": 1.5
+    }
+  ]
+}
