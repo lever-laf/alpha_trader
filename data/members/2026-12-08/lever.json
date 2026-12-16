@@ -1,0 +1,84 @@
+{
+  "member": "lever",
+  "date": "2026-12-08",
+  "index": 100.0,
+  "note": "알파벳·앤트로픽 추가.",
+  "holdings": [
+    {
+      "ticker": "CASH",
+      "weight": 34.55
+    },
+    {
+      "ticker": "005930.KS",
+      "weight": 19.17
+    },
+    {
+      "ticker": "GOOGL",
+      "weight": 8.29
+    },
+    {
+      "ticker": "000660.KS",
+      "weight": 5.06
+    },
+    {
+      "ticker": "TSLA",
+      "weight": 4.63
+    },
+    {
+      "ticker": "SPCX",
+      "weight": 4.24
+    },
+    {
+      "ticker": "PLTR",
+      "weight": 3.03
+    },
+    {
+      "ticker": "TQQQ",
+      "weight": 3.02
+    },
+    {
+      "ticker": "MU",
+      "weight": 2.98
+    },
+    {
+      "ticker": "SSO",
+      "weight": 2.79
+    },
+    {
+      "ticker": "TSLL",
+      "weight": 2.4
+    },
+    {
+      "ticker": "NVDA",
+      "weight": 1.84
+    },
+    {
+      "ticker": "ILMN",
+      "weight": 1.77
+    },
+    {
+      "ticker": "SOXL",
+      "weight": 1.76
+    },
+    {
+      "ticker": "207940.KS",
+      "weight": 1.55
+    },
+    {
+      "ticker": "0193T0.KS",
+      "weight": 1.54
+    },
+    {
+      "ticker": "ABCL",
+      "weight": 0.59
+    },
+    {
+      "ticker": "QLD",
+      "weight": 0.53
+    },
+    {
+      "ticker": "ANT",
+      "weight": 0.26
+    }
+  ]
+}

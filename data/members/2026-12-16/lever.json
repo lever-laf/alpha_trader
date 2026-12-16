@@ -1,0 +1,84 @@
+{
+  "member": "lever",
+  "date": "2026-12-16",
+  "index": 100.0,
+  "note": "체결 없음. 12/16 종가 기준 비중 갱신.",
+  "holdings": [
+    {
+      "ticker": "CASH",
+      "weight": 31.87
+    },
+    {
+      "ticker": "005930.KS",
+      "weight": 17.25
+    },
+    {
+      "ticker": "GOOGL",
+      "weight": 7.74
+    },
+    {
+      "ticker": "000660.KS",
+      "weight": 5.83
+    },
+    {
+      "ticker": "SPCX",
+      "weight": 5.05
+    },
+    {
+      "ticker": "TSLA",
+      "weight": 4.61
+    },
+    {
+      "ticker": "0193T0.KS",
+      "weight": 3.73
+    },
+    {
+      "ticker": "MU",
+      "weight": 3.59
+    },
+    {
+      "ticker": "PLTR",
+      "weight": 3.0
+    },
+    {
+      "ticker": "TQQQ",
+      "weight": 2.85
+    },
+    {
+      "ticker": "TSLL",
+      "weight": 2.36
+    },
+    {
+      "ticker": "NVDA",
+      "weight": 2.02
+    },
+    {
+      "ticker": "SSO",
+      "weight": 1.94
+    },
+    {
+      "ticker": "SOXL",
+      "weight": 1.93
+    },
+    {
+      "ticker": "QLD",
+      "weight": 1.89
+    },
+    {
+      "ticker": "ILMN",
+      "weight": 1.84
+    },
+    {
+      "ticker": "207940.KS",
+      "weight": 1.54
+    },
+    {
+      "ticker": "ABCL",
+      "weight": 0.57
+    },
+    {
+      "ticker": "ANT",
+      "weight": 0.39
+    }
+  ]
+}

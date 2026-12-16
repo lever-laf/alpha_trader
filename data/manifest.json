@@ -301,6 +301,96 @@
           "file": "lever.json"
         }
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "members": [
+        {
+          "id": "lever",
+          "file": "lever.json"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "members": [
+        {
+          "id": "lever",
+          "file": "lever.json"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "members": [
+        {
+          "id": "lever",
+          "file": "lever.json"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "members": [
+        {
+          "id": "lever",
+          "file": "lever.json"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "members": [
+        {
+          "id": "lever",
+          "file": "lever.json"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "members": [
+        {
+          "id": "lever",
+          "file": "lever.json"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "members": [
+        {
+          "id": "lever",
+          "file": "lever.json"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "members": [
+        {
+          "id": "lever",
+          "file": "lever.json"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "members": [
+        {
+          "id": "lever",
+          "file": "lever.json"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "members": [
+        {
+          "id": "lever",
+          "file": "lever.json"
+        }
+      ]
     }
   ]
 }

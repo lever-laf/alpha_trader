@@ -1,0 +1,84 @@
+{
+  "member": "lever",
+  "date": "2026-12-02",
+  "index": 100.0,
+  "note": "삼성전자·SK하이닉스·알파벳 추가.",
+  "holdings": [
+    {
+      "ticker": "CASH",
+      "weight": 34.47
+    },
+    {
+      "ticker": "005930.KS",
+      "weight": 19.04
+    },
+    {
+      "ticker": "GOOGL",
+      "weight": 6.91
+    },
+    {
+      "ticker": "000660.KS",
+      "weight": 4.89
+    },
+    {
+      "ticker": "TSLA",
+      "weight": 4.57
+    },
+    {
+      "ticker": "SPCX",
+      "weight": 4.22
+    },
+    {
+      "ticker": "NVDA",
+      "weight": 4.03
+    },
+    {
+      "ticker": "TSLL",
+      "weight": 3.18
+    },
+    {
+      "ticker": "TQQQ",
+      "weight": 3.15
+    },
+    {
+      "ticker": "SSO",
+      "weight": 2.8
+    },
+    {
+      "ticker": "PLTR",
+      "weight": 2.64
+    },
+    {
+      "ticker": "MU",
+      "weight": 2.58
+    },
+    {
+      "ticker": "SOXL",
+      "weight": 2.12
+    },
+    {
+      "ticker": "ILMN",
+      "weight": 1.7
+    },
+    {
+      "ticker": "207940.KS",
+      "weight": 1.41
+    },
+    {
+      "ticker": "CRCL",
+      "weight": 0.83
+    },
+    {
+      "ticker": "ABCL",
+      "weight": 0.61
+    },
+    {
+      "ticker": "QLD",
+      "weight": 0.54
+    },
+    {
+      "ticker": "0193T0.KS",
+      "weight": 0.31
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "member": "lever",
+  "date": "2026-12-04",
+  "index": 100.0,
+  "note": "앤트로픽 신규 편입, 0193T0(SK하이닉스 2x) 추가.",
+  "holdings": [
+    {
+      "ticker": "CASH",
+      "weight": 34.68
+    },
+    {
+      "ticker": "005930.KS",
+      "weight": 18.95
+    },
+    {
+      "ticker": "GOOGL",
+      "weight": 6.91
+    },
+    {
+      "ticker": "000660.KS",
+      "weight": 4.89
+    },
+    {
+      "ticker": "TSLA",
+      "weight": 4.52
+    },
+    {
+      "ticker": "SPCX",
+      "weight": 4.07
+    },
+    {
+      "ticker": "NVDA",
+      "weight": 3.77
+    },
+    {
+      "ticker": "TQQQ",
+      "weight": 3.04
+    },
+    {
+      "ticker": "TSLL",
+      "weight": 3.03
+    },
+    {
+      "ticker": "SSO",
+      "weight": 2.77
+    },
+    {
+      "ticker": "MU",
+      "weight": 2.67
+    },
+    {
+      "ticker": "PLTR",
+      "weight": 2.61
+    },
+    {
+      "ticker": "SOXL",
+      "weight": 1.96
+    },
+    {
+      "ticker": "ILMN",
+      "weight": 1.7
+    },
+    {
+      "ticker": "207940.KS",
+      "weight": 1.47
+    },
+    {
+      "ticker": "0193T0.KS",
+      "weight": 0.95
+    },
+    {
+      "ticker": "CRCL",
+      "weight": 0.75
+    },
+    {
+      "ticker": "ABCL",
+      "weight": 0.64
+    },
+    {
+      "ticker": "QLD",
+      "weight": 0.53
+    },
+    {
+      "ticker": "ANT",
+      "weight": 0.09
+    }
+  ]
+}

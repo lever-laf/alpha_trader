@@ -1,0 +1,84 @@
+{
+  "member": "lever",
+  "date": "2026-12-07",
+  "index": 100.0,
+  "note": "써클 전량 매도, 엔비디아 일부 매도. 알파벳·테슬라·SOXL·팔란티어·마이크론·앤트로픽·0193T0 추가.",
+  "holdings": [
+    {
+      "ticker": "CASH",
+      "weight": 35.66
+    },
+    {
+      "ticker": "005930.KS",
+      "weight": 19.1
+    },
+    {
+      "ticker": "GOOGL",
+      "weight": 7.58
+    },
+    {
+      "ticker": "000660.KS",
+      "weight": 4.94
+    },
+    {
+      "ticker": "TSLA",
+      "weight": 4.71
+    },
+    {
+      "ticker": "SPCX",
+      "weight": 4.05
+    },
+    {
+      "ticker": "MU",
+      "weight": 3.06
+    },
+    {
+      "ticker": "TQQQ",
+      "weight": 2.97
+    },
+    {
+      "ticker": "PLTR",
+      "weight": 2.94
+    },
+    {
+      "ticker": "SSO",
+      "weight": 2.79
+    },
+    {
+      "ticker": "TSLL",
+      "weight": 2.47
+    },
+    {
+      "ticker": "NVDA",
+      "weight": 1.87
+    },
+    {
+      "ticker": "SOXL",
+      "weight": 1.81
+    },
+    {
+      "ticker": "ILMN",
+      "weight": 1.76
+    },
+    {
+      "ticker": "207940.KS",
+      "weight": 1.53
+    },
+    {
+      "ticker": "0193T0.KS",
+      "weight": 1.46
+    },
+    {
+      "ticker": "ABCL",
+      "weight": 0.6
+    },
+    {
+      "ticker": "QLD",
+      "weight": 0.53
+    },
+    {
+      "ticker": "ANT",
+      "weight": 0.17
+    }
+  ]
+}

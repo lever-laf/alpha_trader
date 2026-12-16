@@ -1,0 +1,84 @@
+{
+  "member": "lever",
+  "date": "2026-12-11",
+  "index": 100.0,
+  "note": "SK하이닉스·0193T0 추가.",
+  "holdings": [
+    {
+      "ticker": "CASH",
+      "weight": 31.72
+    },
+    {
+      "ticker": "005930.KS",
+      "weight": 18.37
+    },
+    {
+      "ticker": "GOOGL",
+      "weight": 8.07
+    },
+    {
+      "ticker": "000660.KS",
+      "weight": 6.08
+    },
+    {
+      "ticker": "SPCX",
+      "weight": 5.01
+    },
+    {
+      "ticker": "TSLA",
+      "weight": 4.57
+    },
+    {
+      "ticker": "MU",
+      "weight": 3.49
+    },
+    {
+      "ticker": "PLTR",
+      "weight": 3.04
+    },
+    {
+      "ticker": "TQQQ",
+      "weight": 2.97
+    },
+    {
+      "ticker": "0193T0.KS",
+      "weight": 2.46
+    },
+    {
+      "ticker": "SSO",
+      "weight": 2.28
+    },
+    {
+      "ticker": "TSLL",
+      "weight": 2.26
+    },
+    {
+      "ticker": "NVDA",
+      "weight": 2.16
+    },
+    {
+      "ticker": "SOXL",
+      "weight": 1.87
+    },
+    {
+      "ticker": "207940.KS",
+      "weight": 1.68
+    },
+    {
+      "ticker": "ILMN",
+      "weight": 1.68
+    },
+    {
+      "ticker": "QLD",
+      "weight": 1.44
+    },
+    {
+      "ticker": "ABCL",
+      "weight": 0.57
+    },
+    {
+      "ticker": "ANT",
+      "weight": 0.28
+    }
+  ]
+}

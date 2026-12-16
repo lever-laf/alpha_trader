@@ -1,0 +1,84 @@
+{
+  "member": "lever",
+  "date": "2026-12-09",
+  "index": 100.0,
+  "note": "SPCX·QLD·엔비디아 추가, SSO 일부 매도.",
+  "holdings": [
+    {
+      "ticker": "CASH",
+      "weight": 33.6
+    },
+    {
+      "ticker": "005930.KS",
+      "weight": 18.71
+    },
+    {
+      "ticker": "GOOGL",
+      "weight": 8.27
+    },
+    {
+      "ticker": "000660.KS",
+      "weight": 4.9
+    },
+    {
+      "ticker": "SPCX",
+      "weight": 4.66
+    },
+    {
+      "ticker": "TSLA",
+      "weight": 4.45
+    },
+    {
+      "ticker": "MU",
+      "weight": 3.33
+    },
+    {
+      "ticker": "PLTR",
+      "weight": 3.11
+    },
+    {
+      "ticker": "TQQQ",
+      "weight": 3.1
+    },
+    {
+      "ticker": "SSO",
+      "weight": 2.35
+    },
+    {
+      "ticker": "TSLL",
+      "weight": 2.21
+    },
+    {
+      "ticker": "NVDA",
+      "weight": 2.19
+    },
+    {
+      "ticker": "SOXL",
+      "weight": 1.95
+    },
+    {
+      "ticker": "ILMN",
+      "weight": 1.75
+    },
+    {
+      "ticker": "207940.KS",
+      "weight": 1.63
+    },
+    {
+      "ticker": "QLD",
+      "weight": 1.46
+    },
+    {
+      "ticker": "0193T0.KS",
+      "weight": 1.44
+    },
+    {
+      "ticker": "ABCL",
+      "weight": 0.62
+    },
+    {
+      "ticker": "ANT",
+      "weight": 0.27
+    }
+  ]
+}

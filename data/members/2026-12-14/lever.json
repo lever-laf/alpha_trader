@@ -1,0 +1,84 @@
+{
+  "member": "lever",
+  "date": "2026-12-14",
+  "index": 100.0,
+  "note": "QLD 추가, SSO 일부 매도.",
+  "holdings": [
+    {
+      "ticker": "CASH",
+      "weight": 37.25
+    },
+    {
+      "ticker": "005930.KS",
+      "weight": 16.78
+    },
+    {
+      "ticker": "GOOGL",
+      "weight": 7.31
+    },
+    {
+      "ticker": "000660.KS",
+      "weight": 5.69
+    },
+    {
+      "ticker": "SPCX",
+      "weight": 4.65
+    },
+    {
+      "ticker": "TSLA",
+      "weight": 4.33
+    },
+    {
+      "ticker": "MU",
+      "weight": 3.12
+    },
+    {
+      "ticker": "PLTR",
+      "weight": 2.72
+    },
+    {
+      "ticker": "TQQQ",
+      "weight": 2.6
+    },
+    {
+      "ticker": "0193T0.KS",
+      "weight": 2.34
+    },
+    {
+      "ticker": "TSLL",
+      "weight": 2.22
+    },
+    {
+      "ticker": "NVDA",
+      "weight": 1.91
+    },
+    {
+      "ticker": "SSO",
+      "weight": 1.83
+    },
+    {
+      "ticker": "QLD",
+      "weight": 1.75
+    },
+    {
+      "ticker": "207940.KS",
+      "weight": 1.61
+    },
+    {
+      "ticker": "ILMN",
+      "weight": 1.55
+    },
+    {
+      "ticker": "SOXL",
+      "weight": 1.55
+    },
+    {
+      "ticker": "ABCL",
+      "weight": 0.53
+    },
+    {
+      "ticker": "ANT",
+      "weight": 0.26
+    }
+  ]
+}
