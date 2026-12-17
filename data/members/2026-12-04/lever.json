@@ -10,75 +10,93 @@
     },
     {
       "ticker": "005930.KS",
-      "weight": 18.95
+      "weight": 18.95,
+      "cost_ret": 9.19
     },
     {
       "ticker": "GOOGL",
-      "weight": 6.91
+      "weight": 6.91,
+      "cost_ret": -12.83
     },
     {
       "ticker": "000660.KS",
-      "weight": 4.89
+      "weight": 4.89,
+      "cost_ret": 2.01
     },
     {
       "ticker": "TSLA",
-      "weight": 4.52
+      "weight": 4.52,
+      "cost_ret": -9.73
     },
     {
       "ticker": "SPCX",
-      "weight": 4.07
+      "weight": 4.07,
+      "cost_ret": -4.66
     },
     {
       "ticker": "NVDA",
-      "weight": 3.77
+      "weight": 3.77,
+      "cost_ret": -31.18
     },
     {
       "ticker": "TQQQ",
-      "weight": 3.04
+      "weight": 3.04,
+      "cost_ret": -8.1
     },
     {
       "ticker": "TSLL",
-      "weight": 3.03
+      "weight": 3.03,
+      "cost_ret": 45.24
     },
     {
       "ticker": "SSO",
-      "weight": 2.77
+      "weight": 2.77,
+      "cost_ret": -8.17
     },
     {
       "ticker": "MU",
-      "weight": 2.67
+      "weight": 2.67,
+      "cost_ret": 81.93
     },
     {
       "ticker": "PLTR",
-      "weight": 2.61
+      "weight": 2.61,
+      "cost_ret": 14.88
     },
     {
       "ticker": "SOXL",
-      "weight": 1.96
+      "weight": 1.96,
+      "cost_ret": -60.51
     },
     {
       "ticker": "ILMN",
-      "weight": 1.7
+      "weight": 1.7,
+      "cost_ret": -8.06
     },
     {
       "ticker": "207940.KS",
-      "weight": 1.47
+      "weight": 1.47,
+      "cost_ret": -2.01
     },
     {
       "ticker": "0193T0.KS",
-      "weight": 0.95
+      "weight": 0.95,
+      "cost_ret": 45.98
     },
     {
       "ticker": "CRCL",
-      "weight": 0.75
+      "weight": 0.75,
+      "cost_ret": -57.57
     },
     {
       "ticker": "ABCL",
-      "weight": 0.64
+      "weight": 0.64,
+      "cost_ret": 14.53
     },
     {
       "ticker": "QLD",
-      "weight": 0.53
+      "weight": 0.53,
+      "cost_ret": -3.14
     },
     {
       "ticker": "ANT",

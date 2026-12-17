@@ -10,75 +10,93 @@
     },
     {
       "ticker": "005930.KS",
-      "weight": 18.37
+      "weight": 18.37,
+      "cost_ret": 1.73
     },
     {
       "ticker": "GOOGL",
-      "weight": 8.07
+      "weight": 8.07,
+      "cost_ret": -15.66
     },
     {
       "ticker": "000660.KS",
-      "weight": 6.08
+      "weight": 6.08,
+      "cost_ret": -5.15
     },
     {
       "ticker": "SPCX",
-      "weight": 5.01
+      "weight": 5.01,
+      "cost_ret": 5.32
     },
     {
       "ticker": "TSLA",
-      "weight": 4.57
+      "weight": 4.57,
+      "cost_ret": -21.8
     },
     {
       "ticker": "MU",
-      "weight": 3.49
+      "weight": 3.49,
+      "cost_ret": 69.56
     },
     {
       "ticker": "PLTR",
-      "weight": 3.04
+      "weight": 3.04,
+      "cost_ret": 15.52
     },
     {
       "ticker": "TQQQ",
-      "weight": 2.97
+      "weight": 2.97,
+      "cost_ret": -13.93
     },
     {
       "ticker": "0193T0.KS",
-      "weight": 2.46
+      "weight": 2.46,
+      "cost_ret": -14.1
     },
     {
       "ticker": "SSO",
-      "weight": 2.28
+      "weight": 2.28,
+      "cost_ret": -13.4
     },
     {
       "ticker": "TSLL",
-      "weight": 2.26
+      "weight": 2.26,
+      "cost_ret": 3.97
     },
     {
       "ticker": "NVDA",
-      "weight": 2.16
+      "weight": 2.16,
+      "cost_ret": -32.99
     },
     {
       "ticker": "SOXL",
-      "weight": 1.87
+      "weight": 1.87,
+      "cost_ret": -64.25
     },
     {
       "ticker": "207940.KS",
-      "weight": 1.68
+      "weight": 1.68,
+      "cost_ret": 7.9
     },
     {
       "ticker": "ILMN",
-      "weight": 1.68
+      "weight": 1.68,
+      "cost_ret": -12.71
     },
     {
       "ticker": "QLD",
-      "weight": 1.44
+      "weight": 1.44,
+      "cost_ret": -4.18
     },
     {
       "ticker": "ABCL",
-      "weight": 0.57
+      "weight": 0.57,
+      "cost_ret": -2.68
     },
     {
       "ticker": "ANT",
-      "weight": 0.28
+      "weight": 0.28,
+      "cost_ret": 5.29
     }
   ]
 }

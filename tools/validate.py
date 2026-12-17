@@ -8,6 +8,7 @@
           조회되지 않으면 오타이거나 존재하지 않는 종목이므로 반려한다.
   - 레버리지: 신규 티커 이름에 레버리지 표현이 있으면 배수 등록을 요구한다.
               배수를 1로 두면 실효 익스포저가 실제보다 낮게 나온다.
+  - 평단 수익률: 종목별 선택 필드 cost_ret 은 숫자(%)여야 하고 CASH 에는 넣지 않는다.
   - 스키마: 정해진 키 외의 필드(특히 amount/value/balance/qty/shares 같은
             숫자 필드)는 금액·주수를 몰래 얹는 통로가 되므로 통째로 반려한다.
   - 유출: note·member·scope 이름 같은 문자열 필드에 금액·주수로 보이는
@@ -31,7 +32,8 @@ LEV_HINT = ("3x", "2x", "lev", "bull", "bear", "ultra", "레버리지", "인버�
 # qty/shares 등)가 있으면 무엇이든 반려 — 화이트리스트라 신규 유출 필드명도
 # 미리 막는다.
 ALLOWED_TOP_KEYS = {"member", "date", "index", "note", "holdings", "scopes"}
-ALLOWED_HOLDING_KEYS = {"ticker", "weight"}
+# cost_ret 은 선택 필드: 그날 종가 기준 평균 매입단가 대비 수익률(%). 가격·수량이 아닌 비율이라 허용.
+ALLOWED_HOLDING_KEYS = {"ticker", "weight", "cost_ret"}
 ALLOWED_SCOPE_KEYS = {"name", "holdings"}
 
 errors: list[str] = []
@@ -161,6 +163,14 @@ def main() -> int:
                     ok = check_extra_keys(rel, f"{label} 항목", h, ALLOWED_HOLDING_KEYS) and ok
                 raw = str(h.get("ticker", "")).strip()
                 t = key(raw)
+                if isinstance(h, dict) and "cost_ret" in h:
+                    cr = h["cost_ret"]
+                    if t == "CASH":
+                        errors.append(f"{rel} — {label} CASH 에는 cost_ret 을 넣을 수 없음"); ok = False
+                    elif isinstance(cr, bool) or not isinstance(cr, (int, float)) \
+                            or cr != cr or cr in (float("inf"), float("-inf")) or cr <= -100:
+                        errors.append(f"{rel} — {label} {raw} 의 cost_ret 은 -100 보다 큰 숫자(%)여야 함: {cr!r}")
+                        ok = False
                 if not t or t == "CASH":
                     continue
                 if t in INSTR:
