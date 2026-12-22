@@ -6,59 +6,73 @@
   "holdings": [
     {
       "ticker": "NVDA",
-      "weight": 31.92
+      "weight": 31.92,
+      "cost_ret": 13.71
     },
     {
       "ticker": "MU",
-      "weight": 11.66
+      "weight": 11.66,
+      "cost_ret": 155.78
     },
     {
       "ticker": "SNDK",
-      "weight": 11.56
+      "weight": 11.56,
+      "cost_ret": 86.76
     },
     {
       "ticker": "GOOGL",
-      "weight": 8.29
+      "weight": 8.29,
+      "cost_ret": 3.86
     },
     {
       "ticker": "TSLA",
-      "weight": 7.43
+      "weight": 7.43,
+      "cost_ret": -15.82
     },
     {
       "ticker": "SOXL",
-      "weight": 5.89
+      "weight": 5.89,
+      "cost_ret": -10.45
     },
     {
       "ticker": "IREN",
-      "weight": 4.51
+      "weight": 4.51,
+      "cost_ret": 47.35
     },
     {
       "ticker": "TSLL",
-      "weight": 4.27
+      "weight": 4.27,
+      "cost_ret": 32.51
     },
     {
       "ticker": "PLTR",
-      "weight": 4.21
+      "weight": 4.21,
+      "cost_ret": 19.0
     },
     {
       "ticker": "SSO",
-      "weight": 3.14
+      "weight": 3.14,
+      "cost_ret": -2.02
     },
     {
       "ticker": "ILMN",
-      "weight": 2.34
+      "weight": 2.34,
+      "cost_ret": 16.95
     },
     {
       "ticker": "CRCL",
-      "weight": 2.33
+      "weight": 2.33,
+      "cost_ret": -15.55
     },
     {
       "ticker": "TQQQ",
-      "weight": 1.53
+      "weight": 1.53,
+      "cost_ret": -3.85
     },
     {
       "ticker": "SPCX",
-      "weight": 0.92
+      "weight": 0.92,
+      "cost_ret": -0.67
     }
   ]
 }

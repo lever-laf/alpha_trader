@@ -26,7 +26,7 @@
     {
       "ticker": "SPCX",
       "weight": 4.66,
-      "cost_ret": -0.28
+      "cost_ret": -0.27
     },
     {
       "ticker": "TSLA",
@@ -61,7 +61,7 @@
     {
       "ticker": "NVDA",
       "weight": 2.19,
-      "cost_ret": -34.11
+      "cost_ret": -30.67
     },
     {
       "ticker": "SOXL",
@@ -81,7 +81,7 @@
     {
       "ticker": "QLD",
       "weight": 1.46,
-      "cost_ret": -3.38
+      "cost_ret": -0.56
     },
     {
       "ticker": "0193T0.KS",

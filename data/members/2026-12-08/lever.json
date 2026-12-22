@@ -16,7 +16,7 @@
     {
       "ticker": "GOOGL",
       "weight": 8.29,
-      "cost_ret": -13.4
+      "cost_ret": -11.69
     },
     {
       "ticker": "000660.KS",
@@ -81,7 +81,7 @@
     {
       "ticker": "0193T0.KS",
       "weight": 1.54,
-      "cost_ret": 1.75
+      "cost_ret": 2.98
     },
     {
       "ticker": "ABCL",
@@ -96,7 +96,7 @@
     {
       "ticker": "ANT",
       "weight": 0.26,
-      "cost_ret": -1.91
+      "cost_ret": 0.02
     }
   ]
 }

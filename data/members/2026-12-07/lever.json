@@ -16,7 +16,7 @@
     {
       "ticker": "GOOGL",
       "weight": 7.58,
-      "cost_ret": -12.14
+      "cost_ret": -11.54
     },
     {
       "ticker": "000660.KS",
@@ -26,7 +26,7 @@
     {
       "ticker": "TSLA",
       "weight": 4.71,
-      "cost_ret": -19.11
+      "cost_ret": -18.18
     },
     {
       "ticker": "SPCX",
@@ -36,7 +36,7 @@
     {
       "ticker": "MU",
       "weight": 3.06,
-      "cost_ret": 69.62
+      "cost_ret": 50.8
     },
     {
       "ticker": "TQQQ",
@@ -46,7 +46,7 @@
     {
       "ticker": "PLTR",
       "weight": 2.94,
-      "cost_ret": 14.61
+      "cost_ret": 13.2
     },
     {
       "ticker": "SSO",
@@ -66,7 +66,7 @@
     {
       "ticker": "SOXL",
       "weight": 1.81,
-      "cost_ret": -65.52
+      "cost_ret": -64.91
     },
     {
       "ticker": "ILMN",
@@ -81,7 +81,7 @@
     {
       "ticker": "0193T0.KS",
       "weight": 1.46,
-      "cost_ret": 41.57
+      "cost_ret": -2.86
     },
     {
       "ticker": "ABCL",
@@ -96,7 +96,7 @@
     {
       "ticker": "ANT",
       "weight": 0.17,
-      "cost_ret": 0.47
+      "cost_ret": -2.54
     }
   ]
 }

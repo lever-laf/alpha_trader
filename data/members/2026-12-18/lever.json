@@ -1,0 +1,112 @@
+{
+  "member": "lever",
+  "date": "2026-12-18",
+  "index": 100.0,
+  "note": "310200 신규 편입.",
+  "holdings": [
+    {
+      "ticker": "CASH",
+      "weight": 29.13
+    },
+    {
+      "ticker": "005930.KS",
+      "weight": 16.96,
+      "cost_ret": 3.0
+    },
+    {
+      "ticker": "GOOGL",
+      "weight": 7.8,
+      "cost_ret": -10.52
+    },
+    {
+      "ticker": "000660.KS",
+      "weight": 5.83,
+      "cost_ret": 0.67
+    },
+    {
+      "ticker": "SPCX",
+      "weight": 5.02,
+      "cost_ret": 12.92
+    },
+    {
+      "ticker": "TSLA",
+      "weight": 4.74,
+      "cost_ret": -11.06
+    },
+    {
+      "ticker": "0193T0.KS",
+      "weight": 3.81,
+      "cost_ret": 3.36
+    },
+    {
+      "ticker": "MU",
+      "weight": 3.43,
+      "cost_ret": 82.43
+    },
+    {
+      "ticker": "TQQQ",
+      "weight": 3.21,
+      "cost_ret": 1.97
+    },
+    {
+      "ticker": "PLTR",
+      "weight": 3.18,
+      "cost_ret": 32.49
+    },
+    {
+      "ticker": "TSLL",
+      "weight": 2.61,
+      "cost_ret": 32.05
+    },
+    {
+      "ticker": "SOXL",
+      "weight": 2.31,
+      "cost_ret": -51.56
+    },
+    {
+      "ticker": "NVDA",
+      "weight": 2.2,
+      "cost_ret": -25.08
+    },
+    {
+      "ticker": "SSO",
+      "weight": 2.02,
+      "cost_ret": -6.74
+    },
+    {
+      "ticker": "QLD",
+      "weight": 2.02,
+      "cost_ret": 9.31
+    },
+    {
+      "ticker": "ILMN",
+      "weight": 1.82,
+      "cost_ret": 3.59
+    },
+    {
+      "ticker": "207940.KS",
+      "weight": 1.46,
+      "cost_ret": 2.68
+    },
+    {
+      "ticker": "RKLB",
+      "weight": 0.85,
+      "cost_ret": 8.52
+    },
+    {
+      "ticker": "310200.KQ",
+      "weight": 0.58,
+      "cost_ret": 1.15
+    },
+    {
+      "ticker": "ABCL",
+      "weight": 0.58,
+      "cost_ret": 9.33
+    },
+    {
+      "ticker": "ANT",
+      "weight": 0.44,
+      "cost_ret": 32.4
+    }
+  ]
+}

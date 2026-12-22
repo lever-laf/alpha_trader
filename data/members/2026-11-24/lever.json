@@ -26,17 +26,17 @@
     {
       "ticker": "SPCX",
       "weight": 9.46,
-      "cost_ret": -20.81
+      "cost_ret": -7.44
     },
     {
       "ticker": "SSO",
       "weight": 8.03,
-      "cost_ret": -16.59
+      "cost_ret": -9.25
     },
     {
       "ticker": "TQQQ",
       "weight": 6.78,
-      "cost_ret": -39.39
+      "cost_ret": -12.6
     },
     {
       "ticker": "TSLL",

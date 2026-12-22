@@ -11,17 +11,17 @@
     {
       "ticker": "005930.KS",
       "weight": 19.04,
-      "cost_ret": 14.08
+      "cost_ret": 13.06
     },
     {
       "ticker": "GOOGL",
       "weight": 6.91,
-      "cost_ret": -14.58
+      "cost_ret": -10.18
     },
     {
       "ticker": "000660.KS",
       "weight": 4.89,
-      "cost_ret": 24.85
+      "cost_ret": 5.11
     },
     {
       "ticker": "TSLA",

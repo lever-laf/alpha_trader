@@ -16,7 +16,7 @@
     {
       "ticker": "GOOGL",
       "weight": 4.73,
-      "cost_ret": -12.92
+      "cost_ret": -12.37
     },
     {
       "ticker": "TSLA",
@@ -51,7 +51,7 @@
     {
       "ticker": "000660.KS",
       "weight": 2.73,
-      "cost_ret": 21.86
+      "cost_ret": 7.42
     },
     {
       "ticker": "MU",
@@ -75,7 +75,8 @@
     },
     {
       "ticker": "207940.KS",
-      "weight": 1.41
+      "weight": 1.41,
+      "cost_ret": -3.06
     },
     {
       "ticker": "CRCL",
@@ -89,7 +90,8 @@
     },
     {
       "ticker": "QLD",
-      "weight": 0.54
+      "weight": 0.54,
+      "cost_ret": 2.21
     },
     {
       "ticker": "0193T0.KS",

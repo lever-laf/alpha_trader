@@ -1,0 +1,117 @@
+{
+  "member": "lever",
+  "date": "2026-12-21",
+  "index": 100.0,
+  "note": "AGLT 신규 편입. SPCX·QLD·RKLB·ABCL 추가, SOXL 일부 매도.",
+  "holdings": [
+    {
+      "ticker": "CASH",
+      "weight": 27.32
+    },
+    {
+      "ticker": "005930.KS",
+      "weight": 17.46,
+      "cost_ret": 7.34
+    },
+    {
+      "ticker": "GOOGL",
+      "weight": 7.94,
+      "cost_ret": -7.84
+    },
+    {
+      "ticker": "000660.KS",
+      "weight": 5.87,
+      "cost_ret": 2.47
+    },
+    {
+      "ticker": "SPCX",
+      "weight": 5.01,
+      "cost_ret": 11.27
+    },
+    {
+      "ticker": "TSLA",
+      "weight": 4.67,
+      "cost_ret": -11.23
+    },
+    {
+      "ticker": "0193T0.KS",
+      "weight": 3.94,
+      "cost_ret": 8.25
+    },
+    {
+      "ticker": "MU",
+      "weight": 3.37,
+      "cost_ret": 81.48
+    },
+    {
+      "ticker": "PLTR",
+      "weight": 3.2,
+      "cost_ret": 34.65
+    },
+    {
+      "ticker": "TQQQ",
+      "weight": 3.19,
+      "cost_ret": 2.83
+    },
+    {
+      "ticker": "TSLL",
+      "weight": 2.57,
+      "cost_ret": 31.21
+    },
+    {
+      "ticker": "NVDA",
+      "weight": 2.18,
+      "cost_ret": -24.76
+    },
+    {
+      "ticker": "QLD",
+      "weight": 2.12,
+      "cost_ret": 9.58
+    },
+    {
+      "ticker": "SOXL",
+      "weight": 2.08,
+      "cost_ret": -52.53
+    },
+    {
+      "ticker": "SSO",
+      "weight": 2.02,
+      "cost_ret": -5.38
+    },
+    {
+      "ticker": "ILMN",
+      "weight": 1.84,
+      "cost_ret": 5.8
+    },
+    {
+      "ticker": "RKLB",
+      "weight": 1.5,
+      "cost_ret": 6.85
+    },
+    {
+      "ticker": "207940.KS",
+      "weight": 1.43,
+      "cost_ret": 1.79
+    },
+    {
+      "ticker": "ABCL",
+      "weight": 1.29,
+      "cost_ret": 2.96
+    },
+    {
+      "ticker": "310200.KQ",
+      "weight": 0.51,
+      "cost_ret": -8.77
+    },
+    {
+      "ticker": "ANT",
+      "weight": 0.42,
+      "cost_ret": 27.13
+    },
+    {
+      "ticker": "AGLT",
+      "weight": 0.07,
+      "cost_ret": 15.7
+    }
+  ]
+}

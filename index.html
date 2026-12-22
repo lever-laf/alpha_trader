@@ -107,6 +107,10 @@
   .tiles { display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--rule);
            border:1px solid var(--rule); border-radius:6px; overflow:hidden; }
   .tile { background:var(--surface); padding:17px 20px 19px; }
+  .costret { margin:0 0 14px; font-size:13px; color:var(--ink-2); }
+  .costret b { display:inline-block; margin:0 8px; font-size:20px; color:var(--ink); }
+  .costret b.pos { color:var(--up); } .costret b.neg { color:var(--down); }
+  .costret span { display:block; font-size:12px; }
   .tile .k { font-family:var(--mono); font-size:10.5px; letter-spacing:.07em;
              color:var(--ink-3); text-transform:uppercase; }
   .tile .v { font-size:28px; font-weight:640; letter-spacing:-.03em; margin-top:7px;
@@ -683,6 +687,37 @@ function bindHoldSort(root) {
   });
 }
 
+/* 계좌 수준 "평균 매입가 대비 수익률": 최신 스냅샷의 보유 주식만(현금 제외).
+   종목별 표시와 같이 스냅샷일 → 시세 기준일 가격 변동을 반영해 Σ평가 비중 / Σ원가 비중 − 1.
+   cr 이 없거나 시세가 없는 종목은 분자·분모에서 모두 제외. 누적 지수·기여도와는 무관. */
+function costReturnOf(m) {
+  const prices = RESULTS && RESULTS.prices, asOf = RESULTS && RESULTS.asOf;
+  if (!prices || !asOf) return null;
+  const last = m.snapshots[m.snapshots.length - 1];
+  const stocks = last.holdings.filter(h => h.w > 0 && keyOf(h.t) !== "CASH");
+  let value = 0, cost = 0, n = 0;
+  for (const h of stocks) {
+    const ser = prices[keyOf(h.t)];
+    if (typeof h.cr !== "number" || !ser) continue;
+    const days = Object.keys(ser).sort();
+    const at = d => ser[[...days].reverse().find(x => x <= d)];
+    const base = at(last.date), end = at(asOf);
+    if (!base || !end) continue;
+    const ratio = last.date <= asOf ? end / base : 1;
+    value += h.w * ratio; cost += h.w / (1 + h.cr / 100); n++;
+  }
+  if (!cost) return null;
+  return { ret:(value / cost - 1) * 100, asOf: last.date <= asOf ? asOf : last.date, n, excluded: stocks.length - n };
+}
+
+function costReturnHTML(m) {
+  const c = costReturnOf(m);
+  if (!c) return "";
+  return `<p class="costret" id="costRet">평균 매입가 대비 수익률 (보유 주식 ${c.n}종목 · ${esc(c.asOf)} 기준)
+    <b class="${c.ret > 0.05 ? "pos" : c.ret < -0.05 ? "neg" : ""}">${signed2(c.ret)}%</b>
+    <span>원화 기준, 현금·매도 완료분 제외. 누적 지수와는 다른 값.${c.excluded ? ` 매입가 정보가 없는 ${c.excluded}종목 제외.` : ""}</span></p>`;
+}
+
 function renderMember(m) {
   const last = m.snapshots[m.snapshots.length - 1];
   const sets = [{ name:"통합", holdings:last.holdings }, ...(last.scopes || [])];
@@ -771,6 +806,7 @@ function renderMember(m) {
 
     <section class="card">
       <header><h2>전체 보유 내역</h2><p class="note" id="holdNote">${holdNoteHTML()}</p></header>
+      ${si === 0 ? costReturnHTML(m) : ""}
       <div class="tabbar" style="margin-bottom:12px"><div class="tabs scopes" role="tablist">${
         HOLD_PERIODS.map(x => `<button role="tab" data-period="${x.key}" aria-selected="${x.key === holdPeriod}">${x.label}</button>`).join("")
       }</div><span class="navhint">수익률 기간</span></div>

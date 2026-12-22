@@ -21,7 +21,7 @@
     {
       "ticker": "000660.KS",
       "weight": 5.69,
-      "cost_ret": -3.04
+      "cost_ret": -2.13
     },
     {
       "ticker": "SPCX",
@@ -51,7 +51,7 @@
     {
       "ticker": "0193T0.KS",
       "weight": 2.34,
-      "cost_ret": -10.75
+      "cost_ret": -5.25
     },
     {
       "ticker": "TSLL",
@@ -71,7 +71,7 @@
     {
       "ticker": "QLD",
       "weight": 1.75,
-      "cost_ret": -6.94
+      "cost_ret": -5.76
     },
     {
       "ticker": "207940.KS",

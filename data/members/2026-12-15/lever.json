@@ -26,7 +26,7 @@
     {
       "ticker": "SPCX",
       "weight": 5.14,
-      "cost_ret": 8.37
+      "cost_ret": 8.16
     },
     {
       "ticker": "TSLA",
@@ -36,7 +36,7 @@
     {
       "ticker": "0193T0.KS",
       "weight": 3.68,
-      "cost_ret": -10.41
+      "cost_ret": -6.68
     },
     {
       "ticker": "MU",
@@ -96,7 +96,7 @@
     {
       "ticker": "ANT",
       "weight": 0.39,
-      "cost_ret": 11.62
+      "cost_ret": 9.04
     }
   ]
 }

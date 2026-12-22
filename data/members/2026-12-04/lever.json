@@ -81,7 +81,7 @@
     {
       "ticker": "0193T0.KS",
       "weight": 0.95,
-      "cost_ret": 45.98
+      "cost_ret": -1.03
     },
     {
       "ticker": "CRCL",
@@ -100,7 +100,8 @@
     },
     {
       "ticker": "ANT",
-      "weight": 0.09
+      "weight": 0.09,
+      "cost_ret": 9.47
     }
   ]
 }

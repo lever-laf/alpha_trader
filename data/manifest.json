@@ -391,6 +391,33 @@
           "file": "lever.json"
         }
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "members": [
+        {
+          "id": "lever",
+          "file": "lever.json"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "members": [
+        {
+          "id": "lever",
+          "file": "lever.json"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "members": [
+        {
+          "id": "lever",
+          "file": "lever.json"
+        }
+      ]
     }
   ]
 }
